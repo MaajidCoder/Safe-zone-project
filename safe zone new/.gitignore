@@ -1,0 +1,51 @@
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.project
+.settings/
+.buildpath
+
+# Archives & Backups
+*-20260128T*
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment/Sensitive Files
+.env
+.env.local
+.env.*.local
+config.php
+includes/config.php
+
+# PHP/Web Specific
+vendor/
+composer.lock
+.htaccess (if specific to local setup)
+error_log
+
+# Project Specific
+*.bat (if they contain local paths/secrets)
+tmp/
+temp/

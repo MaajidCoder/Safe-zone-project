@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SafeZone</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo">
+                    <i class="fas fa-shield-alt" style="font-size: 2rem; color: var(--accent);"></i>
+                </div>
+                <h3>Create Account</h3>
+                <p>Join the SafeZone Community</p>
+            </div>
+
+            <form id="registerForm">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" name="firstName" required placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+1 (234) 567-8900">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required placeholder="Create password">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Confirm">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" name="address" required placeholder="Your residential address">
+                </div>
+
+                <div class="role-selection">
+                    <p style="font-size: 0.9rem; font-weight: 500; margin-bottom: 0.5rem; color: var(--text-main);">Select Account Type:</p>
+                    <div class="role-options">
+                        <label class="role-option">
+                            <input type="radio" name="userType" value="member" checked>
+                            <div class="role-card selected">
+                                <i class="fas fa-user"></i>
+                                <span>Citizen</span>
+                            </div>
+                        </label>
+                        <label class="role-option">
+                            <input type="radio" name="userType" value="admin">
+                            <div class="role-card">
+                                <i class="fas fa-user-cog"></i>
+                                <span>Admin</span>
+                            </div>
+                        </label>
+                        <label class="role-option">
+                            <input type="radio" name="userType" value="authority">
+                            <div class="role-card">
+                                <i class="fas fa-user-shield"></i>
+                                <span>Authority</span>
+                            </div>
+                        </label>
+                        <label class="role-option">
+                            <input type="radio" name="userType" value="volunteer">
+                            <div class="role-card">
+                                <i class="fas fa-hands-helping"></i>
+                                <span>Volunteer</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; margin-top: 1rem;">
+                    Create Account <i class="fas fa-user-plus" style="font-size: 0.8rem;"></i>
+                </button>
+
+                <div class="auth-footer">
+                    <p>Already have an account? <a href="login.html">Login here</a></p>
+                    <p style="margin-top: 0.5rem;"><a href="index.html" style="color: var(--text-light); font-weight: normal;">Back to Home</a></p>
+                </div>
+            </form>
+
+            <div id="errorMessage" class="error-message" style="display: none; color: red; text-align: center; margin-top: 1rem;"></div>
+            <div id="successMessage" class="success-message" style="display: none; color: green; text-align: center; margin-top: 1rem;"></div>
+        </div>
+    </div>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>
